@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Kick — Street Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="scoreboard">
+    <div class="team team-blue">
+      <span class="kit-dot kit-blue"></span>
+      <span class="team-name">Harbor Blues</span>
+      <span class="score" id="score-blue">0</span>
+    </div>
+    <div id="clock-box">
+      <div id="clock">01:30</div>
+      <div id="match-label">90-SECOND MATCH</div>
+    </div>
+    <div class="team team-red">
+      <span class="score" id="score-red">0</span>
+      <span class="team-name">Crimson Rovers</span>
+      <span class="kit-dot kit-red"></span>
+    </div>
+  </header>
+
+  <div id="pitch-wrap">
+    <canvas id="game" width="960" height="560"></canvas>
+
+    <div id="title-screen" class="overlay">
+      <h1>HARBOR KICK</h1>
+      <p class="tagline">Street soccer under the harbor lights</p>
+      <p class="teams-line">Harbor Blues <span class="vs">vs</span> Crimson Rovers</p>
+      <button id="start-btn" type="button">Kick off</button>
+      <p class="controls-hint">Move: WASD / Arrow keys &nbsp;·&nbsp; Shoot: Space &nbsp;·&nbsp; Pass: Click &nbsp;·&nbsp; Sprint: Shift</p>
+    </div>
+
+    <div id="goal-banner" class="overlay hidden">
+      <h1 id="goal-text">GOAL!</h1>
+      <p id="goal-sub">Harbor Blues score</p>
+    </div>
+
+    <div id="fulltime-screen" class="overlay hidden">
+      <h1>FULL TIME</h1>
+      <p id="final-score">Harbor Blues 0 — 0 Crimson Rovers</p>
+      <p id="result-line">It ends level.</p>
+      <button id="again-btn" type="button">Play again</button>
+      <p class="controls-hint">or press R to restart</p>
+    </div>
+  </div>
+
+  <footer id="help-bar">
+    <span><b>WASD / Arrows</b> move nearest Blue</span>
+    <span><b>Space</b> shoot</span>
+    <span><b>Click</b> pass toward the click</span>
+    <span><b>Shift</b> sprint (drains stamina)</span>
+    <span><b>R</b> restart</span>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
